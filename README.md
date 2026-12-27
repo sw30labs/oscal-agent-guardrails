@@ -178,3 +178,7 @@ oscal-agent-guardrails/
 ## License
 
 MIT
+
+## Repository profile
+
+- [View the repository profile](https://sw30labs.github.io/oscal-agent-guardrails/profile/)
